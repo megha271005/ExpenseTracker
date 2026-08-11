@@ -228,4 +228,4 @@ MongoDB Atlas Cloud Database
 
 ## Author
 
-Developed by Teja Swaroop Battula
+Developed by Meghana Bezawada
